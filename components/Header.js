@@ -35,9 +35,32 @@ export default function Header() {
         </Link>
       </nav>
 
-      <button className="btn-mobile-nav" onClick={toggleNav}>
-        <i className="fa-solid fa-bars icon-mobile-nav"></i>
-        <i className="fa-solid fa-xmark icon-mobile-nav"></i>
+      <button
+        className="btn-mobile-nav"
+        onClick={toggleNav}
+        aria-label={navOpen ? "Close menu" : "Open menu"}
+        aria-expanded={navOpen}
+      >
+        <svg
+          className="fa-bars icon-mobile-nav"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          aria-hidden="true"
+        >
+          <path d="M3 8h26M3 16h26M3 24h26" />
+        </svg>
+        <svg
+          className="fa-xmark icon-mobile-nav"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          aria-hidden="true"
+        >
+          <path d="M6 6l20 20M26 6L6 26" />
+        </svg>
       </button>
     </header>
   );

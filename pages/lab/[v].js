@@ -98,7 +98,7 @@ export default function Lab({ v }) {
           position: relative;
           z-index: 5;
         }
-        body:has(.lab-vestido) .header :is(a, h1, i) {
+        body:has(.lab-vestido) .header:not(.nav-open) :is(a, h1, svg) {
           color: #f2edeb !important;
         }
       `}</style>

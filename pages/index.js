@@ -150,7 +150,7 @@ export default function Home() {
             </div>
             <div className="cat-img-floating right reveal-text">
               <img
-                src="/imgs/fernanda-garcia-QT07ANmTsU8-unsplash.jpg"
+                src="/imgs/maisons-cover.webp"
                 alt="Maisons"
                 className="cat-img-fill"
               />
@@ -161,7 +161,7 @@ export default function Home() {
           <Link href="/creatives" className="cat-modern-item">
             <div className="cat-img-floating left reveal-text">
               <img
-                src="/imgs/pexels-cottonbro-5582523.jpg"
+                src="/imgs/creatives-cover.webp"
                 alt="Creatives"
                 className="cat-img-fill"
               />

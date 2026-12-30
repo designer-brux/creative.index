@@ -86,7 +86,7 @@ export default function Contact() {
         {/* Lado direito mantém a estética visual (pode ser uma imagem fixa ou apenas cor) */}
         <div className="profile-image-column contact-visual">
           <img
-            src="/imgs/Elegant Black Dress in Motion.png"
+            src="/imgs/contact-dress.webp"
             alt="Contact Visual"
             className="designer-full-img"
           />
