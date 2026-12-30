@@ -25,14 +25,8 @@ function MyApp({ Component, pageProps }) {
 
   return (
     <>
-      {/* Google Analytics respeitando o estado de consentimento */}
-      {gaId && (
-        <GoogleAnalytics
-          gaId={gaId}
-          strategy="afterInteractive"
-          consent={consent}
-        />
-      )}
+      {/* O Google Analytics só é carregado depois que a pessoa aceita os cookies */}
+      {gaId && consent === "granted" && <GoogleAnalytics gaId={gaId} />}
 
       <CookieBanner />
       <Header />

@@ -72,14 +72,14 @@
       {
         "maison": "JW Anderson",
         "slug": "jw-anderson",
-        "period": "2009 – Present",
+        "period": "2008 – Present",
         "current": true
       }
     ],
     "full-name": "Jonathan William Anderson",
-    "born-at": "March 25, 1981",
+    "born-at": "September 17, 1984",
     "born-in": "Northern Ireland",
-    "updatedAt": "2025-01-20"
+    "updatedAt": "2026-12-30"
   },
   {
     "id": 3,
@@ -154,7 +154,7 @@
       {
         "maison": "Diesel",
         "slug": "diesel",
-        "period": "2020 – 2024",
+        "period": "2020 – 2026",
         "current": false
       },
       {
@@ -173,7 +173,7 @@
     "full-name": "Glenn Martens",
     "born-at": "April 29, 1983",
     "born-in": "Belgium",
-    "updatedAt": "2026-01-30"
+    "updatedAt": "2026-12-30"
   },
   {
     "id": 5,
@@ -198,13 +198,13 @@
       {
         "maison": "Valentino",
         "slug": "valentino",
-        "period": " - ",
+        "period": "From 2009",
         "current": false
       },
       {
-        "maison": "Dolce & Gabbanna",
+        "maison": "Dolce & Gabbana",
         "slug": "dolce-gabbana",
-        "period": " - ",
+        "period": "",
         "current": false
       },
       {
@@ -217,7 +217,7 @@
     "full-name": "Sabato De Sarno",
     "born-at": "1983",
     "born-in": "Italy",
-    "updatedAt": "2025-01-20"
+    "updatedAt": "2026-12-30"
   },
   {
     "id": 6,
@@ -330,22 +330,28 @@
     "slug": "dario-vitale",
     "career": [
       {
+        "maison": "Emporio Armani",
+        "slug": "emporio-armani",
+        "period": "2026 – Present",
+        "current": true
+      },
+      {
         "maison": "Versace",
         "slug": "versace",
-        "period": "2025 – 2025",
+        "period": "2025",
         "current": false
       },
       {
         "maison": "Miu Miu",
         "slug": "miu-miu",
-        "period": "2015 – 2025",
+        "period": "2010 – 2025",
         "current": false
       }
     ],
     "full-name": "Dario Vitale",
     "born-at": "1983",
     "born-in": "Italy",
-    "updatedAt": "2026-02-13"
+    "updatedAt": "2026-12-30"
   },
   {
     "id": 10,
@@ -387,8 +393,8 @@
       }
     ],
     "full-name": "Louise Trotter",
-    "born-at": " - ",
+    "born-at": "1969",
     "born-in": "England",
-    "updatedAt": "2026-02-10"
+    "updatedAt": "2026-12-30"
   }
 ]
