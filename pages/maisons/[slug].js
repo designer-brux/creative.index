@@ -4,10 +4,15 @@ import Link from "next/link";
 import maisons from "../../data/maisons.json";
 import designers from "../../data/designers.json";
 
-export default function MaisonProfile() {
-  const router = useRouter();
-  const { slug } = router.query;
+export function getStaticPaths() {
+  return {
+    paths: maisons.map(({ slug }) => ({ params: { slug } })),
+    fallback: false,
+  };
+}
 
+export function getStaticProps({ params }) {
+  const { slug } = params;
   const maison = maisons.find((m) => m.slug === slug);
 
   // Filtra designers que trabalharam nesta maison cruzando os dados
@@ -15,17 +20,17 @@ export default function MaisonProfile() {
     designer.career?.some((job) => job.slug === slug),
   );
 
-  if (!maison)
-    return (
-      <div className="container" style={{ paddingTop: "12rem" }}>
-        Maison not found.
-      </div>
-    );
+  return { props: { maison, associatedDesigners } };
+}
+
+export default function MaisonProfile({ maison, associatedDesigners }) {
+  const router = useRouter();
+  const { slug } = maison;
 
   return (
     <>
       <Head>
-        <title>{maison.name} | creative.index</title>
+        <title>{`${maison.name} | creative.index`}</title>
       </Head>
 
       <section className="creative-profile-layout">
@@ -57,32 +62,34 @@ export default function MaisonProfile() {
                     .replace("/", "")}
                 </a>
               </p>
-              <p>
-                <strong>Social media:</strong>
-                {/* Se for um Array (caso do Demna) */}
-                {Array.isArray(maison["social-media"]) ? (
-                  maison["social-media"].map((link, i) => (
+              {maison["social-media"].length > 0 && (
+                <p>
+                  <strong>Social media:</strong>
+                  {/* Se for um Array (caso do Demna) */}
+                  {Array.isArray(maison["social-media"]) ? (
+                    maison["social-media"].map((link, i) => (
+                      <a
+                        key={i}
+                        href={link.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="social-link"
+                      >
+                        {link.platform}
+                      </a>
+                    ))
+                  ) : (
                     <a
-                      key={i}
-                      href={link.url}
+                      href={maison["social-media"]}
                       target="_blank"
                       rel="noreferrer"
                       className="social-link"
                     >
-                      {link.platform}
+                      Instagram
                     </a>
-                  ))
-                ) : (
-                  <a
-                    href={maison["social-media"]}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="social-link"
-                  >
-                    Instagram
-                  </a>
-                )}
-              </p>
+                  )}
+                </p>
+              )}
             </div>
           </header>
 

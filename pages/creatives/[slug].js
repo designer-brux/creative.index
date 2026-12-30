@@ -2,24 +2,35 @@ import { useRouter } from "next/router";
 import Head from "next/head";
 import Link from "next/link";
 import designers from "../../data/designers.json";
+import maisons from "../../data/maisons.json";
 
-export default function CreativeProfile() {
+export function getStaticPaths() {
+  return {
+    paths: designers.map(({ slug }) => ({ params: { slug } })),
+    fallback: false,
+  };
+}
+
+export function getStaticProps({ params }) {
+  const designer = designers.find((d) => d.slug === params.slug);
+  const maisonSlugs = new Set(maisons.map((m) => m.slug));
+
+  // Só vira link a maison que já tem página no site
+  const career = designer.career.map((job) => ({
+    ...job,
+    hasPage: maisonSlugs.has(job.slug),
+  }));
+
+  return { props: { designer: { ...designer, career } } };
+}
+
+export default function CreativeProfile({ designer }) {
   const router = useRouter();
-  const { slug } = router.query;
-
-  const designer = designers.find((d) => d.slug === slug);
-
-  if (!designer)
-    return (
-      <div className="container" style={{ paddingTop: "12rem" }}>
-        Creative not found.
-      </div>
-    );
 
   return (
     <>
       <Head>
-        <title>{designer.name} | creative.index</title>
+        <title>{`${designer.name} | creative.index`}</title>
       </Head>
 
       <section className="creative-profile-layout">
@@ -80,19 +91,31 @@ export default function CreativeProfile() {
             <h2 className="timeline-title">Career path</h2>
             <div className="timeline-list">
               {designer.career &&
-                designer.career.map((job, index) => (
-                  <Link
-                    href={`/maisons/${job.slug}`}
-                    key={index}
-                    className="timeline-card"
-                  >
+                designer.career.map((job, index) => {
+                  const details = (
                     <div className="card-main">
                       <h3 className="card-maison">{job.maison}</h3>
-                      <span className="card-period">{job.period}</span>
+                      {job.period && (
+                        <span className="card-period">{job.period}</span>
+                      )}
                     </div>
-                    <span className="card-arrow">&rarr;</span>
-                  </Link>
-                ))}
+                  );
+
+                  return job.hasPage ? (
+                    <Link
+                      href={`/maisons/${job.slug}`}
+                      key={index}
+                      className="timeline-card"
+                    >
+                      {details}
+                      <span className="card-arrow">&rarr;</span>
+                    </Link>
+                  ) : (
+                    <div key={index} className="timeline-card timeline-static">
+                      {details}
+                    </div>
+                  );
+                })}
             </div>
           </div>
         </div>

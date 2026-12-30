@@ -1129,7 +1129,7 @@ body::before {
   transform: rotate(-45deg);
 }
 
-.timeline-card:hover {
+.timeline-card:not(.timeline-static):hover {
   padding-left: 2rem;
   background-color: #e4dfdc;
 }

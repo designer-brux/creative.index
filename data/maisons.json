@@ -40,12 +40,7 @@
     "founded": "1966",
     "origin": "Italy",
     "website": "https://www.bottegaveneta.com/",
-    "social-media": [
-      {
-        "url": "",
-        "platform": ""
-      }
-    ],
+    "social-media": [],
     "image": "../imgs/maisons/bottega-veneta.webp",
     "image_credit": "Bottega Veneta Website",
     "updatedAt": "2025-01-20"
