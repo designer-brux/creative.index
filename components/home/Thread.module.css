@@ -1,0 +1,178 @@
+.section {
+  padding: 14rem 0 12rem;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem 6rem;
+  padding: 0 2.4rem 3.2rem;
+}
+.head h2 {
+  font-size: 4.8rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+.first {
+  animation-delay: 0.9s !important;
+}
+.hero {
+  height: 78svh;
+  min-height: 56rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24rem;
+  gap: 5rem;
+  padding: 1.6rem 2.4rem 3.2rem;
+}
+.frame {
+  min-height: 0;
+}
+.wall {
+  position: relative;
+  font-weight: 500;
+  line-height: 1.24;
+  letter-spacing: -0.045em;
+}
+.word {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+  color: #bfb6b1;
+  clip-path: inset(0 100% 0 0);
+  transition:
+    clip-path 0.7s cubic-bezier(0.7, 0, 0.15, 1),
+    color 0.5s;
+}
+.on {
+  clip-path: inset(-30% -30% -30% -5%);
+}
+.stop {
+  color: #1a1a1a;
+}
+.word small {
+  position: absolute;
+  left: 0.4rem;
+  top: -0.35em;
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  padding: 0.2rem 0.3rem;
+  background: #f2edeb;
+  color: #1a1a1a;
+  white-space: nowrap;
+}
+.svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.stitch {
+  fill: none;
+  stroke: #1a1a1a;
+  stroke-width: 2;
+  stroke-dasharray: 13 7;
+  stroke-linecap: round;
+}
+.reveal {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 14;
+  stroke-dasharray: 1;
+  animation: sew 2.2s cubic-bezier(0.5, 0, 0.2, 1) both;
+}
+@keyframes sew {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.side {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  min-height: 0;
+}
+.photo {
+  flex: 1;
+  min-height: 0;
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 25%;
+  display: block;
+}
+.names {
+  list-style: none;
+}
+.names a {
+  display: block;
+  padding: 0.35rem 0;
+  font-size: 1.7rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #6f6864;
+  text-decoration: none;
+}
+.names .here {
+  color: #1a1a1a;
+}
+.names a:focus-visible {
+  outline: 2px solid #1a1a1a;
+}
+@media (max-width: 800px) {
+  .hero {
+    height: auto;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.4rem;
+    padding: 1rem 1.6rem 3rem;
+  }
+  .frame {
+    height: 56svh;
+  }
+  .side {
+    flex-direction: row;
+  }
+  .photo {
+    flex: 0 0 42%;
+  }
+  .names a {
+    padding: 0.55rem 0;
+  }
+  .word small {
+    top: -0.5em;
+    padding: 0;
+    background: none;
+    font-size: 1.05rem;
+  }
+  .wall {
+    line-height: 1.36;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .word {
+    transition: none;
+  }
+  .reveal {
+    animation: none;
+  }
+}
+@media (max-width: 800px) {
+  .section {
+    padding: 9rem 0 7rem;
+  }
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 1.6rem 2.4rem;
+  }
+}

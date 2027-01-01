@@ -1,9 +1,29 @@
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useRouter } from "next/router";
 import { sendGAEvent } from "@next/third-parties/google";
 
 export default function Header() {
   const [navOpen, setNavOpen] = useState(false);
+  const [hidden, setHidden] = useState(false);
+  const { asPath } = useRouter();
+
+  // Some ao descer, volta ao subir.
+  useEffect(() => {
+    let last = window.scrollY;
+    const update = () => {
+      const y = Math.max(0, window.scrollY);
+      if (y < 88) setHidden(false);
+      else if (Math.abs(y - last) < 6) return;
+      else setHidden(y > last);
+      last = y;
+    };
+    setHidden(false);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [asPath]);
+
   const toggleNav = () => setNavOpen(!navOpen);
 
   const handleNavClick = (category) => {
@@ -16,10 +36,13 @@ export default function Header() {
   };
 
   return (
-    <header className={`header ${navOpen ? "nav-open" : ""}`}>
+    <header
+      className={`header ${navOpen ? "nav-open" : ""} ${hidden && !navOpen ? "is-hidden" : ""}`}
+      onFocus={() => setHidden(false)}
+    >
       <Link href="/" className="nav-logo">
         <div className="nav-brand">
-          <h1 className="heading-primary">creative.index</h1>
+          <span className="heading-primary">creative.index</span>
         </div>
       </Link>
 
@@ -35,9 +58,32 @@ export default function Header() {
         </Link>
       </nav>
 
-      <button className="btn-mobile-nav" onClick={toggleNav}>
-        <i className="fa-solid fa-bars icon-mobile-nav"></i>
-        <i className="fa-solid fa-xmark icon-mobile-nav"></i>
+      <button
+        className="btn-mobile-nav"
+        onClick={toggleNav}
+        aria-label={navOpen ? "Close menu" : "Open menu"}
+        aria-expanded={navOpen}
+      >
+        <svg
+          className="fa-bars icon-mobile-nav"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          aria-hidden="true"
+        >
+          <path d="M3 8h26M3 16h26M3 24h26" />
+        </svg>
+        <svg
+          className="fa-xmark icon-mobile-nav"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          aria-hidden="true"
+        >
+          <path d="M6 6l20 20M26 6L6 26" />
+        </svg>
       </button>
     </header>
   );

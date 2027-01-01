@@ -18,11 +18,6 @@ function MyApp({ Component, pageProps }) {
     }
   }, []);
 
-  // O console log para depuração (opcional)
-  if (typeof window !== "undefined") {
-    console.log("Analytics ID:", gaId, "| Consentimento:", consent);
-  }
-
   return (
     <>
       {/* O Google Analytics só é carregado depois que a pessoa aceita os cookies */}

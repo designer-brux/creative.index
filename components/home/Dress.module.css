@@ -1,0 +1,89 @@
+.hero {
+  --dx: 0;
+  position: relative;
+  height: 100svh;
+  min-height: 56rem;
+  margin-top: -8.8rem;
+  overflow: hidden;
+  isolation: isolate;
+  background: #f2edeb;
+}
+.words {
+  position: absolute;
+  z-index: 2;
+  inset: 9rem 0 3rem;
+  /* Preto sobre o fundo claro; inverte sozinho onde cruza o vestido */
+  color: #f2edeb;
+  mix-blend-mode: difference;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0 2.4rem 0 1.6rem;
+  font-size: min(19.2vw, 31svh);
+  font-weight: 600;
+  line-height: 0.86;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
+.words span {
+  display: block;
+  clip-path: inset(100% 0 0 0);
+  transform: translateY(25%);
+}
+.words span:nth-child(3) {
+  align-self: flex-end;
+}
+.ready .words span {
+  clip-path: inset(-20% -5% -30% -5%);
+  transform: none;
+  transition:
+    clip-path 1.1s cubic-bezier(0.2, 0.9, 0.2, 1),
+    transform 1.1s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+.ready .words span:nth-child(2) {
+  transition-delay: 0.12s;
+}
+.ready .words span:nth-child(3) {
+  transition-delay: 0.24s;
+}
+.dress {
+  position: absolute;
+  z-index: 1;
+  left: 67%;
+  top: 53%;
+  width: min(112svh, 86vw);
+  transform: translate(calc(-47% + var(--dx) * -5rem), -50%);
+  transition: transform 1.2s cubic-bezier(0.2, 0.9, 0.2, 1);
+  pointer-events: none;
+  /* A sombra do chão termina em degradê, sem corte */
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 13%);
+  mask-image: linear-gradient(to right, transparent, #000 13%);
+}
+.dress img {
+  display: block;
+  width: 100%;
+}
+@media (max-width: 700px) {
+  .words {
+    inset: 10rem 0 4rem;
+    font-size: 19vw;
+    justify-content: flex-start;
+    gap: 1.5svh;
+  }
+  .dress {
+    width: 150vw;
+    left: 60%;
+    top: 56%;
+  }
+}
+@media (max-width: 700px) {
+  .words span:nth-child(3) {
+    margin-top: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ready .words span,
+  .dress {
+    transition: none;
+  }
+}
