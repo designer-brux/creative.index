@@ -1,7 +1,4 @@
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import designers from "../../data/designers.json";
-import maisons from "../../data/maisons.json";
 import s from "./Dress.module.css";
 
 const SRC = "/imgs/hero/dress.webp";
@@ -95,7 +92,6 @@ export default function Dress() {
     <section
       className={`${s.hero} ${ready ? s.ready : ""}`}
       ref={stage}
-      data-header="red"
       onPointerMove={move}
     >
       <h1 className={s.words}>
@@ -112,10 +108,6 @@ export default function Dress() {
           />
         )}
       </div>
-      <nav className={s.links}>
-        <Link href="/creatives">{designers.length} creatives</Link>
-        <Link href="/maisons">{maisons.length} maisons</Link>
-      </nav>
     </section>
   );
 }

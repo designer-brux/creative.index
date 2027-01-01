@@ -2,7 +2,6 @@ import Head from "next/head";
 import Link from "next/link";
 import { useEffect } from "react";
 import Dress from "../components/home/Dress";
-import Pleats from "../components/home/Pleats";
 import Thread from "../components/home/Thread";
 import designersData from "../data/designers.json";
 import maisonsData from "../data/maisons.json";
@@ -40,10 +39,12 @@ export default function Home() {
       <main>
         <Dress />
 
-        <Pleats>
-          Dive into the creative legacy of the world’s luxury maisons, tracing
-          the visionaries who shaped style, culture, and identity.
-        </Pleats>
+        <section className="hero-text-modern">
+          <h2 className="massive-heading">
+            Dive into the creative legacy of the world’s luxury maisons, tracing
+            the visionaries who shaped style, culture, and identity.
+          </h2>
+        </section>
 
         <Thread />
 

@@ -6,16 +6,13 @@ import { sendGAEvent } from "@next/third-parties/google";
 export default function Header() {
   const [navOpen, setNavOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
-  const [red, setRed] = useState(false);
   const { asPath } = useRouter();
 
-  // Some ao descer, volta ao subir. Sobre a hero vermelha, fica vermelho.
+  // Some ao descer, volta ao subir.
   useEffect(() => {
     let last = window.scrollY;
     const update = () => {
       const y = Math.max(0, window.scrollY);
-      const hero = document.querySelector('[data-header="red"]');
-      setRed(!!hero && hero.getBoundingClientRect().bottom > 88);
       if (y < 88) setHidden(false);
       else if (Math.abs(y - last) < 6) return;
       else setHidden(y > last);
@@ -40,7 +37,7 @@ export default function Header() {
 
   return (
     <header
-      className={`header ${navOpen ? "nav-open" : ""} ${hidden && !navOpen ? "is-hidden" : ""} ${red && !navOpen ? "on-red" : ""}`}
+      className={`header ${navOpen ? "nav-open" : ""} ${hidden && !navOpen ? "is-hidden" : ""}`}
       onFocus={() => setHidden(false)}
     >
       <Link href="/" className="nav-logo">

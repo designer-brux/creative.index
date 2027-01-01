@@ -105,10 +105,6 @@ export default function Thread() {
     <section className={s.section} ref={section}>
       <header className={s.head}>
         <h2>Follow the thread</h2>
-        <p>
-          {people.length} creatives, {houses.length} maisons. Choose a name to
-          trace the career.
-        </p>
       </header>
       <div className={s.hero}>
         <div className={s.frame}>

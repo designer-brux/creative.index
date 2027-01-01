@@ -14,12 +14,6 @@
   line-height: 1;
   letter-spacing: -0.035em;
 }
-.head p {
-  max-width: 34ch;
-  font-size: 1.7rem;
-  font-weight: 500;
-  line-height: 1.35;
-}
 .first {
   animation-delay: 0.9s !important;
 }
@@ -66,7 +60,7 @@
   line-height: 1;
   padding: 0.2rem 0.3rem;
   background: #f2edeb;
-  color: #1f35c7;
+  color: #1a1a1a;
   white-space: nowrap;
 }
 .svg {
@@ -79,8 +73,8 @@
 }
 .stitch {
   fill: none;
-  stroke: #1f35c7;
-  stroke-width: 3;
+  stroke: #1a1a1a;
+  stroke-width: 2;
   stroke-dasharray: 13 7;
   stroke-linecap: round;
 }
@@ -130,10 +124,10 @@
   text-decoration: none;
 }
 .names .here {
-  color: #1f35c7;
+  color: #1a1a1a;
 }
 .names a:focus-visible {
-  outline: 2px solid #1f35c7;
+  outline: 2px solid #1a1a1a;
 }
 @media (max-width: 800px) {
   .hero {

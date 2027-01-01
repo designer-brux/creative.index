@@ -273,14 +273,6 @@ body::before {
   top: -9rem;
 }
 
-.header.on-red {
-  background: #b3121d;
-}
-
-.header.on-red :is(a, .heading-primary, svg) {
-  color: #f2edeb;
-}
-
 .nav-logo {
   text-decoration: none;
   color: #1a1a1a;
@@ -350,6 +342,22 @@ body::before {
 
 .icon-mobile-nav[name="close-outline"] {
   display: none;
+}
+
+.hero-text-modern {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20rem 4rem;
+}
+
+.massive-heading {
+  font-size: clamp(2.4rem, 4vw, 5.6rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-transform: uppercase;
+  color: #1a1a1a;
 }
 
 /******************************************************/
@@ -1268,5 +1276,16 @@ body::before {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+}
+
+@media (max-width: 48em) {
+  .hero-text-modern {
+    padding: 10rem 2rem;
+  }
+
+  .massive-heading {
+    font-size: 2.8rem;
+    line-height: 1.2;
   }
 }
