@@ -129,7 +129,7 @@ export default function Creatives() {
         </div>
       </section>
 
-      {hoveredDesigner && (
+      {hoveredDesigner?.image && (
         <div
           className="hover-preview"
           style={{ left: `${mousePos.x + 20}px`, top: `${mousePos.y + 20}px` }}

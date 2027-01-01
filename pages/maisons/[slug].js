@@ -114,6 +114,9 @@ export default function MaisonProfile({ maison, history }) {
                   >
                     <div className="card-main">
                       <h3 className="card-maison">{name}</h3>
+                      {job.role && (
+                        <span className="card-role">{job.role}</span>
+                      )}
                       {job.period && (
                         <span className="card-period">{job.period}</span>
                       )}

@@ -863,6 +863,16 @@ body::before {
   display: block;
 }
 
+.profile-initials {
+  align-items: flex-end;
+  padding: 0 2.4rem;
+  background: #e4dfdc;
+  font-size: 32vw;
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
 /* Tipografia do Perfil */
 .profile-name {
   font-size: clamp(4rem, 6vw, 8rem);
@@ -919,9 +929,16 @@ body::before {
   margin-bottom: 0.8rem;
 }
 
+.card-role,
 .card-period {
+  display: block;
   font-size: 1.4rem;
   color: #666;
+}
+
+.card-role {
+  margin-bottom: 0.4rem;
+  color: #1a1a1a;
 }
 
 /* Interação do Card (Seta e Opacidade) */
@@ -1214,6 +1231,10 @@ body::before {
   .profile-image-column {
     order: -1; /* Imagem sobe no mobile */
     height: 60vh;
+  }
+
+  .profile-initials {
+    display: none;
   }
 
   .profile-info-column {

@@ -16,30 +16,35 @@
       {
         "maison": "Gucci",
         "slug": "gucci",
+        "role": "Artistic Director",
         "period": "2025 – Present",
         "current": true
       },
       {
         "maison": "Balenciaga",
         "slug": "balenciaga",
+        "role": "Creative Director",
         "period": "2015 – 2025",
         "current": false
       },
       {
         "maison": "Vetements",
         "slug": "vetements",
+        "role": "Co-founder & Designer",
         "period": "2014 – 2019",
         "current": false
       },
       {
         "maison": "Louis Vuitton",
         "slug": "louis-vuitton",
+        "role": "Senior Designer, Womenswear",
         "period": "",
         "current": false
       },
       {
         "maison": "Maison Margiela",
         "slug": "maison-margiela",
+        "role": "Womenswear Designer",
         "period": "2009 – 2013",
         "current": false
       }
@@ -66,18 +71,21 @@
       {
         "maison": "Dior",
         "slug": "dior",
+        "role": "Creative Director",
         "period": "2025 – Present",
         "current": true
       },
       {
         "maison": "Loewe",
         "slug": "loewe",
+        "role": "Creative Director",
         "period": "2013 – 2025",
         "current": false
       },
       {
         "maison": "JW Anderson",
         "slug": "jw-anderson",
+        "role": "Founder & Creative Director",
         "period": "2008 – Present",
         "current": true
       }
@@ -104,36 +112,42 @@
       {
         "maison": "Chanel",
         "slug": "chanel",
+        "role": "Artistic Director",
         "period": "2025 – Present",
         "current": true
       },
       {
         "maison": "Bottega Veneta",
         "slug": "bottega-veneta",
+        "role": "Creative Director",
         "period": "2020 – 2024",
         "current": false
       },
       {
         "maison": "Calvin Klein",
         "slug": "calvin-klein",
+        "role": "Design Director, Womenswear",
         "period": "2016 – 2019",
         "current": false
       },
       {
         "maison": "Celine",
         "slug": "celine",
+        "role": "Senior Designer",
         "period": "2014 – 2016",
         "current": false
       },
       {
         "maison": "Maison Margiela",
         "slug": "maison-margiela",
+        "role": "Designer",
         "period": "2011 – 2014",
         "current": false
       },
       {
         "maison": "Raf Simons",
         "slug": "raf-simons",
+        "role": "Menswear Designer",
         "period": "2007 – 2011",
         "current": false
       }
@@ -160,30 +174,35 @@
       {
         "maison": "Maison Margiela",
         "slug": "maison-margiela",
+        "role": "Creative Director",
         "period": "2025 – Present",
         "current": true
       },
       {
         "maison": "Diesel",
         "slug": "diesel",
+        "role": "Creative Director",
         "period": "2020 – 2026",
         "current": false
       },
       {
         "maison": "Y/Project",
         "slug": "y-project",
+        "role": "Creative Director",
         "period": "2013 – 2024",
         "current": false
       },
       {
         "maison": "Glenn Martens",
         "slug": "glenn-martens",
+        "role": "Founder",
         "period": "2012 – 2013",
         "current": false
       },
       {
         "maison": "Jean Paul Gaultier",
         "slug": "jean-paul-gaultier",
+        "role": "Junior Designer",
         "period": "2008 – 2012",
         "current": false
       }
@@ -210,30 +229,35 @@
       {
         "maison": "Icicle",
         "slug": "icicle",
+        "role": "Creative Director",
         "period": "2026 – Present",
         "current": true
       },
       {
         "maison": "Gucci",
         "slug": "gucci",
+        "role": "Creative Director",
         "period": "2023 – 2025",
         "current": false
       },
       {
         "maison": "Valentino",
         "slug": "valentino",
+        "role": "Fashion Director",
         "period": "2009 – 2023",
         "current": false
       },
       {
         "maison": "Dolce & Gabbana",
         "slug": "dolce-gabbana",
+        "role": "Design Team",
         "period": "",
         "current": false
       },
       {
         "maison": "Prada",
         "slug": "prada",
+        "role": "Design Team",
         "period": "From 2005",
         "current": false
       }
@@ -260,24 +284,28 @@
       {
         "maison": "Fendi",
         "slug": "fendi",
+        "role": "Chief Creative Officer",
         "period": "2025 – Present",
         "current": true
       },
       {
         "maison": "Dior",
         "slug": "dior",
+        "role": "Artistic Director, Womenswear",
         "period": "2016 – 2025",
         "current": false
       },
       {
         "maison": "Valentino",
         "slug": "valentino",
+        "role": "Co-Creative Director",
         "period": "1999 – 2016",
         "current": false
       },
       {
         "maison": "Fendi",
         "slug": "fendi",
+        "role": "Accessories Designer",
         "period": "1989 – 1999",
         "current": false
       }
@@ -304,12 +332,14 @@
       {
         "maison": "Jean Paul Gaultier",
         "slug": "jean-paul-gaultier",
+        "role": "Creative Director",
         "period": "2025 – Present",
         "current": true
       },
       {
         "maison": "Duran Lantink",
         "slug": "duran-lantink",
+        "role": "Founder",
         "period": "From 2019",
         "current": false
       }
@@ -336,24 +366,28 @@
       {
         "maison": "Mugler",
         "slug": "mugler",
+        "role": "Creative Director",
         "period": "2018 – 2025",
         "current": false
       },
       {
         "maison": "Acne Studios",
         "slug": "acne-studios",
+        "role": "Design Director, Pre-collections",
         "period": "Until 2017",
         "current": false
       },
       {
         "maison": "Narciso Rodriguez",
         "slug": "narciso-rodriguez",
+        "role": "Design Director",
         "period": "",
         "current": false
       },
       {
         "maison": "Loewe",
         "slug": "loewe",
+        "role": "Design Team",
         "period": "",
         "current": false
       }
@@ -380,30 +414,35 @@
       {
         "maison": "Emporio Armani",
         "slug": "emporio-armani",
+        "role": "Creative Director",
         "period": "2026 – Present",
         "current": true
       },
       {
         "maison": "Versace",
         "slug": "versace",
+        "role": "Chief Creative Officer",
         "period": "2025",
         "current": false
       },
       {
         "maison": "Miu Miu",
         "slug": "miu-miu",
+        "role": "Design Director",
         "period": "2010 – 2025",
         "current": false
       },
       {
         "maison": "Bottega Veneta",
         "slug": "bottega-veneta",
+        "role": "Design Team",
         "period": "2007 – 2010",
         "current": false
       },
       {
         "maison": "Dsquared2",
         "slug": "dsquared2",
+        "role": "Design Team",
         "period": "2006 – 2007",
         "current": false
       }
@@ -430,54 +469,63 @@
       {
         "maison": "Bottega Veneta",
         "slug": "bottega-veneta",
+        "role": "Creative Director",
         "period": "2025 – Present",
         "current": true
       },
       {
         "maison": "Carven",
         "slug": "carven",
+        "role": "Creative Director",
         "period": "2023 – 2025",
         "current": false
       },
       {
         "maison": "Lacoste",
         "slug": "lacoste",
+        "role": "Creative Director",
         "period": "2018 – 2023",
         "current": false
       },
       {
         "maison": "Joseph",
         "slug": "joseph",
+        "role": "Creative Director",
         "period": "2009 – 2018",
         "current": false
       },
       {
         "maison": "Jigsaw",
         "slug": "jigsaw",
+        "role": "Creative Director",
         "period": "2007 – 2009",
         "current": false
       },
       {
         "maison": "Tommy Hilfiger",
         "slug": "tommy-hilfiger",
+        "role": "Creative Director, Womenswear",
         "period": "",
         "current": false
       },
       {
         "maison": "Gap",
         "slug": "gap",
+        "role": "Vice President, Womenswear Design",
         "period": "",
         "current": false
       },
       {
         "maison": "Calvin Klein",
         "slug": "calvin-klein",
+        "role": "Head of Womenswear",
         "period": "",
         "current": false
       },
       {
         "maison": "Whistles",
         "slug": "whistles",
+        "role": "Creative Director",
         "period": "",
         "current": false
       }
@@ -485,6 +533,213 @@
     "full-name": "Louise Trotter",
     "born-at": "1969",
     "born-in": "England",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": 11,
+    "name": "Martine Rose",
+    "role": "Creative",
+    "image": "",
+    "image_credit": "",
+    "social-media": [
+      {
+        "url": "https://www.instagram.com/martine_rose/",
+        "platform": "Instagram"
+      }
+    ],
+    "slug": "martine-rose",
+    "career": [
+      {
+        "maison": "Balenciaga",
+        "slug": "balenciaga",
+        "role": "Creative Director",
+        "period": "2026 – Present",
+        "current": true
+      },
+      {
+        "maison": "Balenciaga",
+        "slug": "balenciaga",
+        "role": "Menswear Consultant",
+        "period": "2015 – 2018",
+        "current": false
+      },
+      {
+        "maison": "Martine Rose",
+        "slug": "martine-rose",
+        "role": "Founder",
+        "period": "From 2007",
+        "current": false
+      },
+      {
+        "maison": "LMNOP",
+        "slug": "lmnop",
+        "role": "Co-founder",
+        "period": "2002 – 2005",
+        "current": false
+      }
+    ],
+    "full-name": "Martine Rose",
+    "born-at": "November 24, 1980",
+    "born-in": "England",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": 12,
+    "name": "Jack McCollough",
+    "role": "Creative",
+    "image": "",
+    "image_credit": "",
+    "social-media": [
+      {
+        "url": "https://www.instagram.com/jackmccollough/",
+        "platform": "Instagram"
+      }
+    ],
+    "slug": "jack-mccollough",
+    "career": [
+      {
+        "maison": "Loewe",
+        "slug": "loewe",
+        "role": "Co-Creative Director",
+        "period": "2025 – Present",
+        "current": true
+      },
+      {
+        "maison": "Proenza Schouler",
+        "slug": "proenza-schouler",
+        "role": "Co-founder & Creative Director",
+        "period": "2002 – 2025",
+        "current": false
+      }
+    ],
+    "full-name": "Jack McCollough",
+    "born-at": "",
+    "born-in": "Japan",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": 13,
+    "name": "Lazaro Hernandez",
+    "role": "Creative",
+    "image": "",
+    "image_credit": "",
+    "social-media": [
+      {
+        "url": "https://www.instagram.com/lazro/",
+        "platform": "Instagram"
+      }
+    ],
+    "slug": "lazaro-hernandez",
+    "career": [
+      {
+        "maison": "Loewe",
+        "slug": "loewe",
+        "role": "Co-Creative Director",
+        "period": "2025 – Present",
+        "current": true
+      },
+      {
+        "maison": "Proenza Schouler",
+        "slug": "proenza-schouler",
+        "role": "Co-founder & Creative Director",
+        "period": "2002 – 2025",
+        "current": false
+      }
+    ],
+    "full-name": "Lazaro Hernandez",
+    "born-at": "",
+    "born-in": "United States",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": 14,
+    "name": "Miuccia Prada",
+    "role": "Creative",
+    "image": "",
+    "image_credit": "",
+    "social-media": [],
+    "slug": "miuccia-prada",
+    "career": [
+      {
+        "maison": "Prada",
+        "slug": "prada",
+        "role": "Co-Creative Director",
+        "period": "1978 – Present",
+        "current": true
+      },
+      {
+        "maison": "Miu Miu",
+        "slug": "miu-miu",
+        "role": "Founder & Creative Director",
+        "period": "1993 – Present",
+        "current": true
+      }
+    ],
+    "full-name": "Miuccia Bianchi Prada",
+    "born-at": "May 10, 1948",
+    "born-in": "Italy",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": 15,
+    "name": "Raf Simons",
+    "role": "Creative",
+    "image": "",
+    "image_credit": "",
+    "social-media": [
+      {
+        "url": "https://www.instagram.com/rafsimons/",
+        "platform": "Instagram"
+      }
+    ],
+    "slug": "raf-simons",
+    "career": [
+      {
+        "maison": "Prada",
+        "slug": "prada",
+        "role": "Co-Creative Director",
+        "period": "2020 – Present",
+        "current": true
+      },
+      {
+        "maison": "Calvin Klein",
+        "slug": "calvin-klein",
+        "role": "Chief Creative Officer",
+        "period": "2016 – 2018",
+        "current": false
+      },
+      {
+        "maison": "Dior",
+        "slug": "dior",
+        "role": "Creative Director, Womenswear",
+        "period": "2012 – 2015",
+        "current": false
+      },
+      {
+        "maison": "Jil Sander",
+        "slug": "jil-sander",
+        "role": "Creative Director",
+        "period": "2005 – 2012",
+        "current": false
+      },
+      {
+        "maison": "Ruffo Research",
+        "slug": "ruffo-research",
+        "role": "Guest Designer, Menswear",
+        "period": "1999",
+        "current": false
+      },
+      {
+        "maison": "Raf Simons",
+        "slug": "raf-simons",
+        "role": "Founder & Creative Director",
+        "period": "1995 – 2022",
+        "current": false
+      }
+    ],
+    "full-name": "Raf Jan Simons",
+    "born-at": "January 12, 1968",
+    "born-in": "Belgium",
     "updatedAt": "2027-01-01"
   }
 ]
