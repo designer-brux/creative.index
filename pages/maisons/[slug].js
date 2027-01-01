@@ -15,17 +15,26 @@ export function getStaticProps({ params }) {
   const { slug } = params;
   const maison = maisons.find((m) => m.slug === slug);
 
-  // Filtra designers que trabalharam nesta maison cruzando os dados
-  const associatedDesigners = designers.filter((designer) =>
-    designer.career?.some((job) => job.slug === slug),
-  );
+  // Uma entrada por passagem na maison: atuais primeiro, depois as mais
+  // recentes; passagens sem ano de início ficam no fim
+  const startYear = (job) =>
+    Number(job.period.match(/^(?:From )?(\d{4})/)?.[1] ?? 0);
+  const history = designers
+    .flatMap((designer) =>
+      designer.career
+        .filter((job) => job.slug === slug)
+        .map((job) => ({ name: designer.name, slug: designer.slug, job })),
+    )
+    .sort(
+      (a, b) =>
+        b.job.current - a.job.current || startYear(b.job) - startYear(a.job),
+    );
 
-  return { props: { maison, associatedDesigners } };
+  return { props: { maison, history } };
 }
 
-export default function MaisonProfile({ maison, associatedDesigners }) {
+export default function MaisonProfile({ maison, history }) {
   const router = useRouter();
-  const { slug } = maison;
 
   return (
     <>
@@ -96,25 +105,22 @@ export default function MaisonProfile({ maison, associatedDesigners }) {
           <div className="timeline-section">
             <h2 className="timeline-title">Creative History</h2>
             <div className="timeline-list">
-              {associatedDesigners.length > 0 ? (
-                associatedDesigners.map((designer, index) => {
-                  // Busca o período específico que este designer trabalhou nesta maison
-                  const jobInfo = designer.career.find((j) => j.slug === slug);
-
-                  return (
-                    <Link
-                      href={`/creatives/${designer.slug}`}
-                      key={index}
-                      className="timeline-card"
-                    >
-                      <div className="card-main">
-                        <h3 className="card-maison">{designer.name}</h3>
-                        <span className="card-period">{jobInfo?.period}</span>
-                      </div>
-                      <span className="card-arrow">&rarr;</span>
-                    </Link>
-                  );
-                })
+              {history.length > 0 ? (
+                history.map(({ name, slug, job }, index) => (
+                  <Link
+                    href={`/creatives/${slug}`}
+                    key={index}
+                    className="timeline-card"
+                  >
+                    <div className="card-main">
+                      <h3 className="card-maison">{name}</h3>
+                      {job.period && (
+                        <span className="card-period">{job.period}</span>
+                      )}
+                    </div>
+                    <span className="card-arrow">&rarr;</span>
+                  </Link>
+                ))
               ) : (
                 <p
                   className="medium-p"

@@ -7,7 +7,7 @@
     "image_credit": "Getty Images",
     "social-media": [
       {
-        "url": "https://www.instagram.com/demnagram/",
+        "url": "https://www.instagram.com/demna/",
         "platform": "Instagram"
       }
     ],
@@ -32,6 +32,12 @@
         "current": false
       },
       {
+        "maison": "Louis Vuitton",
+        "slug": "louis-vuitton",
+        "period": "",
+        "current": false
+      },
+      {
         "maison": "Maison Margiela",
         "slug": "maison-margiela",
         "period": "2009 – 2013",
@@ -41,7 +47,7 @@
     "full-name": "Demna Gvasalia",
     "born-at": "March 25, 1981",
     "born-in": "Georgia",
-    "updatedAt": "2026-02-10"
+    "updatedAt": "2027-01-01"
   },
   {
     "id": 2,
@@ -89,7 +95,7 @@
     "image_credit": "Dana Lixenberg",
     "social-media": [
       {
-        "url": "https://www.instagram.com/matthieu_blazy/?hl=en",
+        "url": "https://www.instagram.com/matthieu_blazy/",
         "platform": "Instagram"
       }
     ],
@@ -98,7 +104,7 @@
       {
         "maison": "Chanel",
         "slug": "chanel",
-        "period": "2024 – Present",
+        "period": "2025 – Present",
         "current": true
       },
       {
@@ -124,12 +130,18 @@
         "slug": "maison-margiela",
         "period": "2011 – 2014",
         "current": false
+      },
+      {
+        "maison": "Raf Simons",
+        "slug": "raf-simons",
+        "period": "2007 – 2011",
+        "current": false
       }
     ],
     "full-name": "Matthieu Blazy",
     "born-at": "June 27, 1984",
     "born-in": "France",
-    "updatedAt": "2026-01-30"
+    "updatedAt": "2027-01-01"
   },
   {
     "id": 4,
@@ -139,7 +151,7 @@
     "image_credit": "Arnaud Lajeunie",
     "social-media": [
       {
-        "url": "https://www.instagram.com/glennmartens/?hl=en",
+        "url": "https://www.instagram.com/glennmartens/",
         "platform": "Instagram"
       }
     ],
@@ -164,6 +176,12 @@
         "current": false
       },
       {
+        "maison": "Glenn Martens",
+        "slug": "glenn-martens",
+        "period": "2012 – 2013",
+        "current": false
+      },
+      {
         "maison": "Jean Paul Gaultier",
         "slug": "jean-paul-gaultier",
         "period": "2008 – 2012",
@@ -173,7 +191,7 @@
     "full-name": "Glenn Martens",
     "born-at": "April 29, 1983",
     "born-in": "Belgium",
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2027-01-01"
   },
   {
     "id": 5,
@@ -183,12 +201,18 @@
     "image_credit": "Riccardo Raspa",
     "social-media": [
       {
-        "url": "https://www.instagram.com/sabato.desarno/?hl=en",
+        "url": "https://www.instagram.com/sabato.desarno/",
         "platform": "Instagram"
       }
     ],
     "slug": "sabato-de-Sarno",
     "career": [
+      {
+        "maison": "Icicle",
+        "slug": "icicle",
+        "period": "2026 – Present",
+        "current": true
+      },
       {
         "maison": "Gucci",
         "slug": "gucci",
@@ -198,7 +222,7 @@
       {
         "maison": "Valentino",
         "slug": "valentino",
-        "period": "From 2009",
+        "period": "2009 – 2023",
         "current": false
       },
       {
@@ -210,14 +234,14 @@
       {
         "maison": "Prada",
         "slug": "prada",
-        "period": "2005 – 2009",
+        "period": "From 2005",
         "current": false
       }
     ],
     "full-name": "Sabato De Sarno",
     "born-at": "1983",
     "born-in": "Italy",
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2027-01-01"
   },
   {
     "id": 6,
@@ -227,7 +251,7 @@
     "image_credit": "Brigitte Lacombe",
     "social-media": [
       {
-        "url": "https://www.instagram.com/mariagraziachiuri/?hl=en",
+        "url": "https://www.instagram.com/mariagraziachiuri/",
         "platform": "Instagram"
       }
     ],
@@ -271,7 +295,7 @@
     "image_credit": "Prix LVMH",
     "social-media": [
       {
-        "url": "https://www.instagram.com/duranlantinkyo/?hl=en",
+        "url": "https://www.instagram.com/duranlantinkyo/",
         "platform": "Instagram"
       }
     ],
@@ -282,12 +306,18 @@
         "slug": "jean-paul-gaultier",
         "period": "2025 – Present",
         "current": true
+      },
+      {
+        "maison": "Duran Lantink",
+        "slug": "duran-lantink",
+        "period": "From 2019",
+        "current": false
       }
     ],
     "full-name": "Duran Lantink",
     "born-at": "1987",
     "born-in": "Netherlands",
-    "updatedAt": "2026-01-25"
+    "updatedAt": "2027-01-01"
   },
   {
     "id": 8,
@@ -297,7 +327,7 @@
     "image_credit": "Arnaud Lajeunie",
     "social-media": [
       {
-        "url": "https://www.instagram.com/cadwallader/?hl=en",
+        "url": "https://www.instagram.com/cadwallader/",
         "platform": "Instagram"
       }
     ],
@@ -308,12 +338,30 @@
         "slug": "mugler",
         "period": "2018 – 2025",
         "current": false
+      },
+      {
+        "maison": "Acne Studios",
+        "slug": "acne-studios",
+        "period": "Until 2017",
+        "current": false
+      },
+      {
+        "maison": "Narciso Rodriguez",
+        "slug": "narciso-rodriguez",
+        "period": "",
+        "current": false
+      },
+      {
+        "maison": "Loewe",
+        "slug": "loewe",
+        "period": "",
+        "current": false
       }
     ],
     "full-name": "Casey Cadwallader",
     "born-at": "August 15, 1979",
     "born-in": "United States",
-    "updatedAt": "2026-01-29"
+    "updatedAt": "2027-01-01"
   },
   {
     "id": 9,
@@ -323,7 +371,7 @@
     "image_credit": "Stef Mitchell",
     "social-media": [
       {
-        "url": "https://www.instagram.com/dario___vitale/?hl=en",
+        "url": "https://www.instagram.com/dario___vitale/",
         "platform": "Instagram"
       }
     ],
@@ -346,12 +394,24 @@
         "slug": "miu-miu",
         "period": "2010 – 2025",
         "current": false
+      },
+      {
+        "maison": "Bottega Veneta",
+        "slug": "bottega-veneta",
+        "period": "2007 – 2010",
+        "current": false
+      },
+      {
+        "maison": "Dsquared2",
+        "slug": "dsquared2",
+        "period": "2006 – 2007",
+        "current": false
       }
     ],
     "full-name": "Dario Vitale",
     "born-at": "1983",
     "born-in": "Italy",
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2027-01-01"
   },
   {
     "id": 10,
@@ -390,11 +450,41 @@
         "slug": "joseph",
         "period": "2009 – 2018",
         "current": false
+      },
+      {
+        "maison": "Jigsaw",
+        "slug": "jigsaw",
+        "period": "2007 – 2009",
+        "current": false
+      },
+      {
+        "maison": "Tommy Hilfiger",
+        "slug": "tommy-hilfiger",
+        "period": "",
+        "current": false
+      },
+      {
+        "maison": "Gap",
+        "slug": "gap",
+        "period": "",
+        "current": false
+      },
+      {
+        "maison": "Calvin Klein",
+        "slug": "calvin-klein",
+        "period": "",
+        "current": false
+      },
+      {
+        "maison": "Whistles",
+        "slug": "whistles",
+        "period": "",
+        "current": false
       }
     ],
     "full-name": "Louise Trotter",
     "born-at": "1969",
     "born-in": "England",
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2027-01-01"
   }
 ]

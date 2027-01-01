@@ -24,7 +24,8 @@ export const people = designers
     img: portraits.includes(d.slug)
       ? `/imgs/hero/${d.slug}.webp`
       : d.image.replace("..", ""),
-    career: d.career,
+    // Só passagens com data: sem elas a costura cruza as palavras
+    career: d.career.filter((c) => c.period),
   }))
   .sort((a, b) => a.name.localeCompare(b.name))
   .slice(0, 10);
