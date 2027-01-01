@@ -1,0 +1,80 @@
+.section {
+  position: relative;
+  height: 290svh;
+  background: #b3121d;
+}
+.real {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+}
+.cloth {
+  container-type: size;
+  position: absolute;
+  inset: 0;
+}
+.strip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(100% / var(--n) + 1px);
+  height: 100%;
+  overflow: hidden;
+  background: #f2edeb;
+  transform: scaleX(0);
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.strip::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #1a1a1a;
+  opacity: var(--shade, 0);
+}
+.print {
+  position: absolute;
+  top: 0;
+  width: 100cqw;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 2.4rem;
+}
+.print p {
+  font-size: min(7.3vw, 13svh);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.flat {
+  left: 0;
+  width: 100%;
+  visibility: hidden;
+  background: #f2edeb;
+}
+@media (max-width: 700px) {
+  .section {
+    height: 240svh;
+  }
+  .print {
+    padding: 0 1.6rem;
+  }
+  .print p {
+    font-size: min(12vw, 7svh);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section {
+    height: 100svh;
+  }
+}

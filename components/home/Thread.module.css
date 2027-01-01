@@ -1,5 +1,30 @@
+.section {
+  padding: 14rem 0 12rem;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem 6rem;
+  padding: 0 2.4rem 3.2rem;
+}
+.head h2 {
+  font-size: 4.8rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+.head p {
+  max-width: 34ch;
+  font-size: 1.7rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.first {
+  animation-delay: 0.9s !important;
+}
 .hero {
-  height: calc(100svh - 8.8rem - var(--lab, 0px));
+  height: 78svh;
   min-height: 56rem;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 24rem;
@@ -145,5 +170,15 @@
   }
   .reveal {
     animation: none;
+  }
+}
+@media (max-width: 800px) {
+  .section {
+    padding: 9rem 0 7rem;
+  }
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 1.6rem 2.4rem;
   }
 }
