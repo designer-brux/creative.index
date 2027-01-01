@@ -49,13 +49,15 @@ export default function CreativeProfile({ designer }) {
               <p>
                 <strong>Full Name:</strong> {designer["full-name"]}
               </p>
-              <p>
-                <strong>Born:</strong> {designer["born-at"]}
-              </p>
+              {designer["born-at"] && (
+                <p>
+                  <strong>Born:</strong> {designer["born-at"]}
+                </p>
+              )}
               <p>
                 <strong>Where:</strong> {designer["born-in"]}
               </p>
-              {designer["social-media"] && (
+              {designer["social-media"].length > 0 && (
                 <p>
                   <strong>Social media:</strong>
                   {/* Se for um Array (caso do Demna) */}
@@ -95,6 +97,9 @@ export default function CreativeProfile({ designer }) {
                   const details = (
                     <div className="card-main">
                       <h3 className="card-maison">{job.maison}</h3>
+                      {job.role && (
+                        <span className="card-role">{job.role}</span>
+                      )}
                       {job.period && (
                         <span className="card-period">{job.period}</span>
                       )}
@@ -121,13 +126,26 @@ export default function CreativeProfile({ designer }) {
         </div>
 
         {/* LADO DIREITO: IMAGEM (FIXA) */}
-        <div className="profile-image-column">
-          <img
-            src={designer.image}
-            alt={designer.name}
-            className="designer-full-img"
-          />
-        </div>
+        {designer.image ? (
+          <div className="profile-image-column">
+            <img
+              src={designer.image}
+              alt={designer.name}
+              className="designer-full-img"
+            />
+          </div>
+        ) : (
+          /* Sem retrato ainda: iniciais no lugar da foto */
+          <div
+            className="profile-image-column profile-initials"
+            aria-hidden="true"
+          >
+            {designer.name
+              .split(" ")
+              .map((word) => word[0])
+              .join("")}
+          </div>
+        )}
       </section>
     </>
   );
